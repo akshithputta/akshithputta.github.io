@@ -1,0 +1,27 @@
+<header>
+  <nav class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      {% unless page.url == "/" %}
+      <a class="navbar-brand" href="{{ '/' | relative_url }}"><span class="font-weight-bold">{{ site.first_name }}</span> {{ site.last_name }}</a>
+      {% endunless %}
+      <button class="navbar-toggler" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links" onclick="var n=document.getElementById('nav-links');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o);">
+        <span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        {% for item in site.nav %}
+        {% assign active = false %}
+        {% if item.url == "/" and page.url == "/" %}{% assign active = true %}
+        {% elsif item.url != "/" and page.url contains item.url %}{% assign active = true %}{% endif %}
+        <li class="nav-item{% if active %} active{% endif %}">
+          <a class="nav-link" href="{{ item.url | relative_url }}">{{ item.title }}{% if active %}<span class="sr-only">(current)</span>{% endif %}</a>
+        </li>
+        {% endfor %}
+        <li class="toggle-container">
+          <button id="light-toggle" title="Change theme" aria-label="Change theme">
+            <i class="fas fa-moon"></i><i class="fas fa-sun"></i>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+</header>

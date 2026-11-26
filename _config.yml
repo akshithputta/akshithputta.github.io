@@ -1,0 +1,55 @@
+# -----------------------------------------------------------------------------
+# Site settings
+# -----------------------------------------------------------------------------
+title: Akshith Reddy Putta
+first_name: Akshith Reddy
+last_name: Putta
+description: >-
+  Akshith Reddy Putta — NLP researcher working on automated fact-checking,
+  retrieval, and small language models.
+keywords: NLP, natural language processing, fact-checking, computational linguistics, AI
+url: https://akshithputta.github.io
+baseurl: ""
+lang: en
+timezone: America/Chicago
+
+# Contact / socials (shown under the bio and in the footer)
+email: ap72522@eid.utexas.edu
+scholar_userid: w3jzUd4AAAAJ
+github_username: akshithputta
+linkedin_username: akshith-reddy-putta-7470673a7
+acl_anthology: akshith-reddy-putta
+
+# Name variants that get highlighted in author lists
+self_names:
+  - Akshith Reddy Putta
+  - Akshith Putta
+
+# Navigation (order matters)
+nav:
+  - title: about
+    url: /
+  - title: publications
+    url: /publications/
+  - title: cv
+    url: /cv/
+
+# Number of news items shown on the home page
+news_limit: 5
+
+# -----------------------------------------------------------------------------
+# Build settings (all plugins below are supported natively by GitHub Pages)
+# -----------------------------------------------------------------------------
+markdown: kramdown
+permalink: pretty
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
+  - .jekyll-cache

@@ -1,0 +1,120 @@
+# Publications, newest first.
+#   abbr:     short venue badge text
+#   selected: true -> also shown on the home page
+#   links:    any of abs (uses `abstract`), paper, arxiv, pdf, code, data, demo, bib, slides, poster
+# Author names listed in `self_names` in _config.yml are highlighted automatically.
+
+- key: putta2026casefacts
+  year: 2026
+  abbr: ACL
+  title: "CaseFacts: A Benchmark for Legal Fact-Checking and Precedent Retrieval"
+  url: https://aclanthology.org/2026.acl-long.785/
+  authors: [Akshith Reddy Putta, Jacob Devasier, Chengkai Li]
+  venue: "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (ACL 2026)"
+  selected: true
+  links:
+    paper: https://aclanthology.org/2026.acl-long.785/
+    arxiv: https://arxiv.org/abs/2601.17230
+    code: https://github.com/idirlab/CaseFacts
+  abstract: >-
+    Automated Fact-Checking has largely focused on verifying general knowledge against static corpora,
+    overlooking high-stakes domains like law where truth is evolving and technically complex. We introduce
+    CaseFacts, a benchmark for verifying colloquial legal claims against U.S. Supreme Court precedents.
+    Unlike existing resources that map formal texts to formal texts, CaseFacts challenges systems to bridge
+    the semantic gap between layperson assertions and technical jurisprudence while accounting for temporal
+    validity. The dataset consists of 6,294 claims categorized as Supported, Refuted, or Overruled. We
+    construct this benchmark using a multi-stage pipeline that leverages Large Language Models (LLMs) to
+    synthesize claims from expert case summaries, employing a novel semantic similarity heuristic to
+    efficiently identify and verify complex legal overrulings. Experiments with state-of-the-art LLMs reveal
+    that the task remains challenging; notably, augmenting models with unrestricted web search degrades
+    performance compared to closed-book baselines due to the retrieval of noisy, non-authoritative
+    precedents. We release CaseFacts to spur research into legal fact verification systems.
+
+- key: devasier2026frameguided
+  year: 2026
+  abbr: LREC
+  title: "Frame-Guided Synthetic Claim Generation for Automatic Fact-Checking Using High-Volume Tabular Data"
+  url: https://arxiv.org/abs/2601.17232
+  authors: [Jacob Devasier, Akshith Putta, Qing Wang, Alankrit Moses, Chengkai Li]
+  venue: "Proceedings of the Fifteenth Language Resources and Evaluation Conference (LREC 2026)"
+  selected: true
+  links:
+    arxiv: https://arxiv.org/abs/2601.17232
+  abstract: >-
+    Automated fact-checking benchmarks have largely ignored the challenge of verifying claims against
+    real-world, high-volume structured data, instead focusing on small, curated tables. We introduce a new
+    large-scale, multilingual dataset to address this critical gap. It contains 78,503 synthetic claims
+    grounded in 434 complex OECD tables, which average over 500K rows each. We propose a novel,
+    frame-guided methodology where algorithms programmatically select significant data points based on six
+    semantic frames to generate realistic claims in English, Chinese, Spanish, and Hindi. Crucially, we
+    demonstrate through knowledge-probing experiments that LLMs have not memorized these facts, forcing
+    systems to perform genuine retrieval and reasoning rather than relying on parameterized knowledge. We
+    provide a baseline SQL-generation system and show that our benchmark is highly challenging. Our analysis
+    identifies evidence retrieval as the primary bottleneck, with models struggling to find the correct data
+    in massive tables. This dataset provides a critical new resource for advancing research on this
+    unsolved, real-world problem.
+
+- key: putta2025claimcheckrt
+  year: 2025
+  abbr: arXiv
+  title: "ClaimCheck: Real-Time Fact-Checking with Small Language Models"
+  url: https://arxiv.org/abs/2510.01226
+  authors: [Akshith Reddy Putta, Jacob Devasier, Chengkai Li]
+  venue: "arXiv preprint arXiv:2510.01226"
+  selected: true
+  links:
+    arxiv: https://arxiv.org/abs/2510.01226
+    code: https://github.com/idirlab/claimcheck
+  abstract: >-
+    We introduce ClaimCheck, an LLM-guided automatic fact-checking system designed to verify real-world
+    claims using live Web evidence and small language models. Unlike prior systems that rely on large,
+    closed-source models and static knowledge stores, ClaimCheck employs a transparent, stepwise
+    verification pipeline that mirrors human fact-checking workflows consisting of Web search query
+    planning, Web-based evidence retrieval and summarization, evidence synthesis and re-retrieval, and claim
+    verdict evaluation. Each module is optimized for small LLMs, allowing the system to deliver accurate and
+    interpretable fact-checking with significantly lower computational requirements. Despite using a much
+    smaller Qwen3-4B model, ClaimCheck achieves state-of-the-art accuracy of 76.4% on the AVeriTeC dataset,
+    outperforming previous approaches using LLaMA3.1 70B and GPT-4o. Extensive ablations demonstrate that
+    careful modular design and prompting strategies can overcome the limitations of smaller LLMs.
+
+- key: devasier2025frames
+  year: 2025
+  abbr: ACL Findings
+  title: "Task-Oriented Automatic Fact-Checking with Frame-Semantics"
+  url: https://aclanthology.org/2025.findings-acl.711/
+  authors: [Jacob Devasier, Akshith Reddy Putta, Rishabh Mediratta, Chengkai Li]
+  venue: "Findings of the Association for Computational Linguistics: ACL 2025"
+  links:
+    paper: https://aclanthology.org/2025.findings-acl.711/
+    arxiv: https://arxiv.org/abs/2501.13288
+  abstract: >-
+    We propose a novel paradigm for automatic fact-checking that leverages frame semantics to enhance the
+    structured understanding of claims and guide the process of fact-checking them. To support this, we
+    introduce a pilot dataset of real-world claims extracted from PolitiFact, specifically annotated for
+    large-scale structured data. This dataset underpins two case studies: the first investigates
+    voting-related claims using the Vote semantic frame, while the second explores various semantic frames
+    based on data sources from the Organisation for Economic Co-operation and Development (OECD). Our
+    findings demonstrate the effectiveness of frame semantics in improving evidence retrieval and
+    explainability for fact-checking. Finally, we conducted a survey of frames evoked in fact-checked
+    claims, identifying high-impact frames to guide future work in this direction.
+
+- key: putta2025claimcheck
+  year: 2025
+  abbr: KnowledgeNLP
+  title: "ClaimCheck: Automatic Fact-Checking of Textual Claims using Web Evidence"
+  url: https://aclanthology.org/2025.knowledgenlp-1.26/
+  authors: [Akshith Reddy Putta, Jacob Devasier, Chengkai Li]
+  venue: "Proceedings of the 4th International Workshop on Knowledge-Augmented Methods for Natural Language Processing (KnowledgeNLP @ NAACL 2025)"
+  links:
+    paper: https://aclanthology.org/2025.knowledgenlp-1.26/
+    code: https://github.com/idirlab/claimcheck
+  abstract: >-
+    We introduce ClaimCheck, an efficient fact-checking system that verifies textual claims using smaller,
+    open-source large language models. ClaimCheck integrates two fact-checking strategies, claim-matching
+    and novel claim processing. Claim-matching uses related fact-checks from trusted organizations to
+    fact-check a claim. Novel claim processing breaks down fact-checking into manageable subtasks—generating
+    targeted questions, retrieving Web evidence, extracting answers, and synthesizing verdicts. Evaluation
+    on the AVeriTeC benchmark demonstrates 62.6% verdict prediction accuracy, with claim-matching providing
+    a 2.8% improvement. ClaimCheck approaches the performance of state-of-the-art systems while requiring
+    significantly fewer computational resources, demonstrating the effectiveness of using small language
+    models for fact-checking tasks.

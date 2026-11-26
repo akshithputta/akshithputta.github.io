@@ -1,0 +1,49 @@
+---
+layout: default
+---
+<div class="post">
+  <header class="post-header">
+    <h1 class="post-title"><span class="font-weight-bold">{{ site.first_name }}</span> {{ site.last_name }}</h1>
+    {% if page.subtitle %}<p class="desc">{{ page.subtitle }}</p>{% endif %}
+  </header>
+
+  <article>
+    <div class="profile">
+      <figure>
+        <img src="{{ page.profile.image | relative_url }}" class="headshot" width="800" height="1000" alt="Photo of {{ site.title }}">
+      </figure>
+      {% if page.profile.address %}<div class="address">{{ page.profile.address }}</div>{% endif %}
+    </div>
+
+    <div class="clearfix">
+      {{ content }}
+    </div>
+
+    {% if page.news %}
+    <div class="news">
+      <h2>news</h2>
+      <table class="news-table">
+        {% for item in site.data.news limit: site.news_limit %}
+        <tr>
+          <th scope="row">{{ item.date | date: "%b %Y" }}</th>
+          <td>{{ item.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</td>
+        </tr>
+        {% endfor %}
+      </table>
+    </div>
+    {% endif %}
+
+    {% if page.selected_papers %}
+    <div class="publications">
+      <h2>selected publications</h2>
+      <ol class="bibliography">
+        {% for pub in site.data.publications %}{% if pub.selected %}
+          {% include publication.html pub=pub %}
+        {% endif %}{% endfor %}
+      </ol>
+    </div>
+    {% endif %}
+
+    {% if page.social %}{% include social.html %}{% endif %}
+  </article>
+</div>

@@ -1,0 +1,11 @@
+# News items, newest first. `text` is Markdown.
+- date: 2026-07-01
+  text: "[CaseFacts](https://aclanthology.org/2026.acl-long.785/), a benchmark for legal fact-checking against U.S. Supreme Court precedent, appears at **ACL 2026**!"
+- date: 2026-05-01
+  text: "[Frame-Guided Synthetic Claim Generation](https://arxiv.org/abs/2601.17232), a large-scale multilingual benchmark for fact-checking over high-volume tabular data, appears at **LREC 2026**."
+- date: 2025-10-01
+  text: "New preprint! [ClaimCheck: Real-Time Fact-Checking with Small Language Models](https://arxiv.org/abs/2510.01226) reaches state-of-the-art accuracy on AVeriTeC with a 4B model."
+- date: 2025-07-01
+  text: "[Task-Oriented Automatic Fact-Checking with Frame-Semantics](https://aclanthology.org/2025.findings-acl.711/) appears in **Findings of ACL 2025**."
+- date: 2025-05-01
+  text: "[ClaimCheck](https://aclanthology.org/2025.knowledgenlp-1.26/) appears at the KnowledgeNLP workshop at **NAACL 2025**."

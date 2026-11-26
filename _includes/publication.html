@@ -1,0 +1,26 @@
+{%- comment -%} Renders one publication entry. Expects `pub`. {%- endcomment -%}
+<li>
+  <div class="pub-row">
+    <div class="abbr"><abbr class="badge badge-{{ pub.abbr | split: ' ' | first | downcase }}">{{ pub.abbr }}</abbr></div>
+    <div class="pub-body" id="{{ pub.key }}">
+      <div class="title">{% if pub.url %}<a href="{{ pub.url }}" target="_blank" rel="noopener noreferrer">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</div>
+      <div class="author">
+        {%- for a in pub.authors -%}
+          {%- if site.self_names contains a -%}<em>{{ a }}</em>{%- else -%}{{ a }}{%- endif -%}
+          {%- if pub.equal_contrib contains a -%}<sup>*</sup>{%- endif -%}
+          {%- unless forloop.last -%}{%- if forloop.rindex == 2 -%}{%- if pub.authors.size > 2 -%},{%- endif %} and {% else -%}, {% endif -%}{%- endunless -%}
+        {%- endfor -%}
+      </div>
+      <div class="periodical"><em><b>{{ pub.venue }}</b></em>, {{ pub.year }}</div>
+      <div class="links">
+        {%- if pub.abstract -%}<button type="button" class="btn btn-sm abstract-toggle" aria-expanded="false" onclick="var e=this.closest('.pub-body').querySelector('.abstract');var o=e.classList.toggle('open');this.setAttribute('aria-expanded',o);">Abs</button>{%- endif -%}
+        {%- for l in pub.links -%}
+          <a href="{{ l[1] }}" class="btn btn-sm" role="button" target="_blank" rel="noopener noreferrer">{{ l[0] | capitalize | replace: "Arxiv", "arXiv" | replace: "Pdf", "PDF" }}</a>
+        {%- endfor -%}
+      </div>
+      {%- if pub.abstract -%}
+      <div class="abstract"><p>{{ pub.abstract }}</p></div>
+      {%- endif -%}
+    </div>
+  </div>
+</li>

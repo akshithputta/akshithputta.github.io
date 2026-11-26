@@ -1,0 +1,11 @@
+<div class="social">
+  <div class="contact-icons">
+    <a href="mailto:{{ site.email }}" title="Email"><i class="fas fa-envelope"></i></a>
+    {% if site.scholar_userid %}<a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}&amp;hl=en" title="Google Scholar" target="_blank" rel="noopener noreferrer"><i class="ai ai-google-scholar"></i></a>{% endif %}
+    {% if site.acl_anthology %}<a href="https://aclanthology.org/people/{{ site.acl_anthology }}/" title="ACL Anthology" target="_blank" rel="noopener noreferrer"><i class="fas fa-book-open"></i></a>{% endif %}
+    {% if site.github_username %}<a href="https://github.com/{{ site.github_username }}" title="GitHub" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>{% endif %}
+    {% if site.linkedin_username %}<a href="https://www.linkedin.com/in/{{ site.linkedin_username }}/" title="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>{% endif %}
+  </div>
+  {% assign email_parts = site.email | split: "@" %}
+  <div class="contact-note">Reach me by email: {{ email_parts[0] }} [at] {{ email_parts[1] | replace: ".", " [dot] " }}</div>
+</div>
