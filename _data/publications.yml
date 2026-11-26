@@ -34,11 +34,13 @@
   year: 2026
   abbr: LREC
   title: "Frame-Guided Synthetic Claim Generation for Automatic Fact-Checking Using High-Volume Tabular Data"
-  url: https://arxiv.org/abs/2601.17232
+  url: https://aclanthology.org/2026.lrec-1.136/
   authors: [Jacob Devasier, Akshith Putta, Qing Wang, Alankrit Moses, Chengkai Li]
   venue: "Proceedings of the Fifteenth Language Resources and Evaluation Conference (LREC 2026)"
   selected: true
   links:
+    paper: https://aclanthology.org/2026.lrec-1.136/
+    pdf: https://aclanthology.org/2026.lrec-1.136.pdf
     arxiv: https://arxiv.org/abs/2601.17232
   abstract: >-
     Automated fact-checking benchmarks have largely ignored the challenge of verifying claims against
@@ -64,6 +66,7 @@
   selected: true
   links:
     arxiv: https://arxiv.org/abs/2510.01226
+    demo: https://idir.claimbuster.org/claimcheck/
     code: https://github.com/idirlab/claimcheck
   abstract: >-
     We introduce ClaimCheck, an LLM-guided automatic fact-checking system designed to verify real-world

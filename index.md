@@ -3,7 +3,7 @@ layout: about
 title: about
 permalink: /
 subtitle: >-
-  Natural Language Processing &middot; Automated Fact-Checking
+  Undergraduate Student &middot; The University of Texas at Austin
 
 profile:
   image: /assets/img/headshot.jpg
@@ -13,15 +13,16 @@ selected_papers: true # show publications marked `selected: true` in _data/publi
 social: true          # show social icons and email at the bottom
 ---
 
-I am a researcher in **natural language processing**. I build systems that
-help people decide what to believe: models that check claims against evidence, retrieve the right sources,
-and explain their verdicts. I am especially interested in making these systems **accurate, transparent,
-and cheap enough to run anywhere**, which has led me to work on fact-checking with small language models,
-reasoning over large structured data, and verification in high-stakes domains such as law.
+I am an undergraduate student at **The University of Texas at Austin**, where I work as a research assistant
+with [Elias Stengel-Eskin](https://esteng.github.io/). I am interested in **natural language processing**,
+and especially in systems that help people decide what to believe: models that check claims against evidence,
+retrieve the right sources, and explain their verdicts. I care about making these systems **accurate,
+transparent, and efficient**, which has led me to work on fact-checking with small language models, reasoning
+over large structured data, and verification in high-stakes domains such as law.
 
-I am a Research Affiliate in the [Innovative Data Intelligence Research (IDIR) Laboratory](https://idir.uta.edu/)
-at The University of Texas at Arlington, where I work with [Chengkai Li](https://ranger.uta.edu/~cli/) and
-Jacob Devasier on data-driven fact-checking.
+I have also worked with [Chengkai Li](https://ranger.uta.edu/~cli/) and Jacob Devasier in the
+[Innovative Data Intelligence Research (IDIR) Laboratory](https://idir.uta.edu/) at The University of Texas at
+Arlington on data-driven fact-checking.
 
 Some of the areas I have been publishing on (click to expand):
 
@@ -36,7 +37,7 @@ Some of the areas I have been publishing on (click to expand):
 <details class="research-area">
   <summary><strong>Fact-checking over structured data with frame semantics</strong></summary>
   <ul>
-    <li><a href="https://arxiv.org/abs/2601.17232" target="_blank" rel="noopener noreferrer">on frame-guided synthetic claims grounded in massive OECD tables (Devasier et al., LREC 2026)</a></li>
+    <li><a href="https://aclanthology.org/2026.lrec-1.136/" target="_blank" rel="noopener noreferrer">on frame-guided synthetic claims grounded in massive OECD tables (Devasier et al., LREC 2026)</a></li>
     <li><a href="https://aclanthology.org/2025.findings-acl.711/" target="_blank" rel="noopener noreferrer">on using semantic frames to structure and guide fact-checking (Devasier et al., ACL Findings 2025)</a></li>
   </ul>
 </details>

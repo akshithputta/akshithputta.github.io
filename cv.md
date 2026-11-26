@@ -27,13 +27,18 @@ permalink: /cv/
 
 <div class="cv-entry">
   <div class="cv-date">Present</div>
-  <div class="cv-body"><strong>The University of Texas at Austin</strong><br><span class="cv-sub">Details coming soon</span></div>
+  <div class="cv-body"><strong>The University of Texas at Austin</strong><br><span class="cv-sub">Undergraduate student</span></div>
 </div>
 
 ## Research Experience
 
 <div class="cv-entry">
   <div class="cv-date">Present</div>
+  <div class="cv-body"><strong>Research Assistant</strong>, The University of Texas at Austin<br><span class="cv-sub">Advised by Elias Stengel-Eskin</span></div>
+</div>
+
+<div class="cv-entry">
+  <div class="cv-date"></div>
   <div class="cv-body"><strong>Research Affiliate</strong>, IDIR Lab, The University of Texas at Arlington<br><span class="cv-sub">Data-driven fact-checking with Chengkai Li</span></div>
 </div>
 
