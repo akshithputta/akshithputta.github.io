@@ -1,0 +1,19 @@
+---
+layout: null
+permalink: /cv/
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>CV | {{ site.title }}</title>
+  <!-- Like esteng.github.io, /cv/ simply forwards to the PDF.
+       To update: edit cv-source/cv.tex, compile with pdflatex (twice), replace assets/pdf/cv.pdf. -->
+  <meta http-equiv="refresh" content="0; url={{ '/assets/pdf/cv.pdf' | relative_url }}">
+  <link rel="canonical" href="{{ '/assets/pdf/cv.pdf' | absolute_url }}">
+</head>
+<body>
+  <p>Redirecting to <a href="{{ '/assets/pdf/cv.pdf' | relative_url }}">the CV (PDF)</a>…</p>
+</body>
+</html>

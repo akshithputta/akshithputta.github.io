@@ -1,0 +1,207 @@
+% =============================================================================
+%  Curriculum Vitae -- Akshith Reddy Putta
+%  Layout modeled on Elias Stengel-Eskin's CV (esteng.github.io).
+%  Compile with pdflatex (works on Overleaf as-is):  pdflatex cv.tex  (run twice
+%  so "Page X of Y" resolves).
+% =============================================================================
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,top=0.75in,bottom=0.9in,left=0.85in,right=0.85in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{multicol}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{linkblue}{RGB}{0, 72, 160}
+\hypersetup{colorlinks=true, urlcolor=linkblue, linkcolor=black}
+\urlstyle{same}
+
+\setlength{\parindent}{0pt}
+\raggedbottom
+
+% ---- Footer: "Page X of Y" ---------------------------------------------------
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[R]{\small Page \thepage\ of \pageref*{LastPage}}
+
+% ---- Section headings: small caps with a rule underneath ---------------------
+\titleformat{\section}{\Large\scshape}{}{0em}{}[\vspace{-0.3em}\titlerule]
+\titlespacing*{\section}{0pt}{1.2em}{0.7em}
+\titleformat{\subsection}{\normalsize\bfseries}{}{0em}{}
+\titlespacing*{\subsection}{0pt}{0.6em}{0.2em}
+
+% ---- Entries -----------------------------------------------------------------
+% \cventry{Institution}{Location}{Role / degree}{Dates}
+\newcommand{\cventry}[4]{%
+  \par\noindent\hspace*{1.2em}%
+  \begin{minipage}[t]{\dimexpr\linewidth-1.2em\relax}
+    \textbf{#1}\hfill #2\\
+    {\small #3\hfill #4}
+  \end{minipage}\par\vspace{0.15em}%
+}
+\newcommand{\advisor}[1]{ -- \textit{Advisor: #1}}
+
+% Dash sub-items under an entry
+\newenvironment{cvdetails}{%
+  \begin{itemize}[leftmargin=3.2em, label=--, itemsep=0pt, topsep=1pt, parsep=0pt]\small}
+  {\end{itemize}\vspace{0.45em}}
+
+% Bulleted list with right-aligned dates (talks, service, ...)
+\newenvironment{cvlist}{%
+  \begin{itemize}[leftmargin=1.2em, label=\textbullet, itemsep=2pt, topsep=2pt]}
+  {\end{itemize}}
+\newcommand{\cvitem}[3]{\item #1\hfill #2\ifx&#3&\else\\{\small\textit{#3}}\fi}
+
+% Numbered publications, own name in bold
+\newcommand{\me}{\textbf{Akshith Reddy Putta}}
+\newenvironment{publist}{%
+  \begin{enumerate}[label={[\arabic*]}, leftmargin=2.4em, labelsep=0.6em, itemsep=3pt, topsep=2pt]}
+  {\end{enumerate}}
+\newcommand{\paper}[1]{\href{#1}{[paper]}}
+\newcommand{\code}[1]{\href{#1}{[code]}}
+\newcommand{\demo}[1]{\href{#1}{[demo]}}
+
+% =============================================================================
+\begin{document}
+
+% ---- Header ------------------------------------------------------------------
+\begin{minipage}[t]{0.55\textwidth}
+  \vspace{0.5em}
+  {\fontsize{24}{28}\selectfont Akshith Reddy Putta}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.42\textwidth}
+  \raggedleft\small
+  Google Scholar: \href{https://scholar.google.com/citations?user=w3jzUd4AAAAJ&hl=en}{Link}\\
+  Website: \href{https://akshithputta.github.io}{akshithputta.github.io}\\
+  Email: \href{mailto:ap72522@eid.utexas.edu}{ap72522@eid.utexas.edu}\\
+  LinkedIn: \href{https://www.linkedin.com/in/akshith-reddy-putta-7470673a7/}{akshith-reddy-putta}\\
+  GitHub: \href{https://github.com/akshithputta}{github.com/akshithputta}
+\end{minipage}
+
+\vspace{0.6em}
+
+% ---- Education ---------------------------------------------------------------
+\section{Education}
+
+\cventry{The University of Texas at Austin}{Austin, USA}
+        {B.S. in Computer Science}{2023--Present}
+\vspace{0.3em}
+
+% ---- Research Experience -----------------------------------------------------
+\section{Research Experience}
+
+\cventry{The University of Texas at Austin}{Austin, USA}
+        {Undergraduate Research Assistant\advisor{Elias Stengel-Eskin}}{July 2026--Present}
+\vspace{0.45em}
+
+\cventry{The University of Texas at Arlington -- IDIR Lab}{Arlington, USA}
+        {Undergraduate Research Assistant\advisor{Chengkai Li}}{May 2024--July 2026}
+\begin{cvdetails}
+  \item NLP research on automated fact-checking, retrieval over structured data, and frame semantics
+  \item Led two first-author research projects (ClaimCheck, CaseFacts) to publication at ACL venues
+  \item Contributed to the deployed ClaimBuster API, used by partners including the Duke Reporters' Lab
+\end{cvdetails}
+
+% ---- Research Projects -------------------------------------------------------
+\section{Research Projects}
+
+\cventry{CaseFacts: Legal Fact-Checking and Precedent Retrieval}{\paper{https://aclanthology.org/2026.acl-long.785/} \code{https://github.com/idirlab/CaseFacts}}
+        {First author -- ACL 2026}{2025--2026}
+\begin{cvdetails}
+  \item Built the first large-scale benchmark (6,294 claims) for verifying colloquial legal claims against
+        U.S.\ Supreme Court precedent, labeled Supported, Refuted, or Overruled
+  \item Designed a multi-stage LLM pipeline to synthesize and validate claims, with a novel
+        semantic-similarity heuristic for identifying overruled precedents
+  \item Showed that unrestricted web search \emph{degrades} LLM fact-checking relative to closed-book baselines
+\end{cvdetails}
+
+\cventry{ClaimCheck: Real-Time Fact-Checking with Small Language Models}{\demo{https://idir.claimbuster.org/claimcheck/} \code{https://github.com/idirlab/claimcheck}}
+        {First author -- KnowledgeNLP @ NAACL 2025, CySoc @ ICWSM 2026}{October 2024--July 2025}
+\begin{cvdetails}
+  \item Built an explainable, agentic fact-checking system that verifies real-world claims with live web
+        evidence and a small (4B) reasoning LLM
+  \item Modular pipeline of query planning, web retrieval, evidence summarization and synthesis, and verdict evaluation
+  \item 76.4\% verdict accuracy on AVeriTeC, +5.9 points over the previous best system, which used far larger models
+\end{cvdetails}
+
+\cventry{ClaimLens: Frame-Semantic and Check-Worthiness Methods for Fact-Checking}{}
+        {Contributing author -- Findings of ACL 2025, LREC 2026}{May 2024--November 2025}
+\begin{cvdetails}
+  \item Detects check-worthy factual statements to counter misinformation on social media
+  \item Used semantic frames to structure claims and guide evidence retrieval over large statistical (OECD) tables
+\end{cvdetails}
+
+% ---- Publications ------------------------------------------------------------
+\section{Publications (peer-reviewed)}
+
+\begin{publist}
+  \item \me, Jacob Devasier, and Chengkai Li,
+        ``CaseFacts: A benchmark for legal fact-checking and precedent retrieval'',
+        \textit{Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (ACL)}, 2026.
+        \paper{https://aclanthology.org/2026.acl-long.785/}
+
+  \item \me, Jacob Devasier, and Chengkai Li,
+        ``ClaimCheck: Real-time automatic fact-checking with small language models'',
+        \textit{7th International Workshop on Cyber Social Threats (CySoc) at ICWSM}, 2026.
+        \paper{https://workshop-proceedings.icwsm.org/abstract.php?id=2026_05}
+
+  \item Jacob Devasier, \me, Qing Wang, Alankrit Moses, and Chengkai Li,
+        ``Frame-guided synthetic claim generation for automatic fact-checking using high-volume tabular data'',
+        \textit{Proceedings of the Fifteenth Language Resources and Evaluation Conference (LREC)}, 2026.
+        \paper{https://aclanthology.org/2026.lrec-1.136/}
+
+  \item Jacob Devasier, \me, Rishabh Mediratta, and Chengkai Li,
+        ``Task-oriented automatic fact-checking with frame-semantics'',
+        \textit{Findings of the Association for Computational Linguistics: ACL 2025}, 2025.
+        \paper{https://aclanthology.org/2025.findings-acl.711/}
+
+  \item \me, Jacob Devasier, and Chengkai Li,
+        ``ClaimCheck: Automatic fact-checking of textual claims using web evidence'',
+        \textit{Proceedings of the 4th International Workshop on Knowledge-Augmented Methods for Natural
+        Language Processing (KnowledgeNLP) at NAACL}, 2025.
+        \paper{https://aclanthology.org/2025.knowledgenlp-1.26/}
+\end{publist}
+
+% ---- Talks -------------------------------------------------------------------
+\section{Talks and Presentations}
+
+\begin{cvlist}
+  \cvitem{ClaimCheck: Real-Time Automatic Fact-Checking with Small Language Models}{2026}
+         {Talk -- CySoc Workshop at ICWSM 2026}
+  \cvitem{Task-Oriented Automatic Fact-Checking with Frame-Semantics}{2025}
+         {Poster -- ACL 2025}
+  \cvitem{ClaimCheck: Automatic Fact-Checking of Textual Claims using Web Evidence}{2025}
+         {Poster -- KnowledgeNLP Workshop at NAACL 2025}
+\end{cvlist}
+
+% ---- Service -----------------------------------------------------------------
+\section{Service}
+
+\subsection*{Reviewing}
+\begin{cvlist}
+  \item Reviewer: ACL Rolling Review (October 2024, February 2025, January 2026), EMNLP 2025 System
+        Demonstrations, LREC 2026, KnowledgeNLP Workshop
+\end{cvlist}
+
+% ---- Skills ------------------------------------------------------------------
+\section{Skills}
+
+\begin{multicols}{2}
+\raggedright
+\begin{itemize}[leftmargin=1.2em, label=\textbullet, itemsep=2pt, topsep=0pt]
+  \item \textbf{Programming:} Python, Java, SQL
+  \item \textbf{ML / NLP:} PyTorch, vLLM, Ollama, Sentence Transformers
+  \item \textbf{Data:} pandas, NumPy, Matplotlib, SQLite
+  \item \textbf{Tools:} Git, Serper, Google Programmable Search Engine
+\end{itemize}
+\end{multicols}
+
+\end{document}

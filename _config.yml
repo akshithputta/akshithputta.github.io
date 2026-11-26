@@ -32,7 +32,7 @@ nav:
   - title: publications
     url: /publications/
   - title: cv
-    url: /cv/
+    url: /assets/pdf/cv.pdf
 
 # Number of news items shown on the home page
 news_limit: 5
@@ -47,6 +47,7 @@ plugins:
   - jekyll-sitemap
 
 exclude:
+  - cv-source
   - README.md
   - Gemfile
   - Gemfile.lock

@@ -261,6 +261,7 @@ ol.bibliography > li { margin-bottom: 1rem; }
 .abbr .badge-arxiv { background-color: #b31b1b; }
 .abbr .badge-lrec { background-color: #1f7a4d; }
 .abbr .badge-knowledgenlp { background-color: #6c4ab6; }
+.abbr .badge-cysoc { background-color: #b35c00; }
 
 .pub-body .title { font-weight: 400; }
 .pub-body .title a { color: var(--global-text-color); }
@@ -273,7 +274,7 @@ ol.bibliography > li { margin-bottom: 1rem; }
 .pub-body .periodical b { font-weight: 400; }
 
 .links { margin-top: 0.25rem; }
-.links .btn, .cv-download .btn {
+.links .btn {
   display: inline-block;
   margin: 0.25rem 0.35rem 0.25rem 0;
   padding: 0.05rem 0.55rem;
@@ -284,7 +285,7 @@ ol.bibliography > li { margin-bottom: 1rem; }
   font: inherit; font-size: 0.75rem; font-weight: 400;
   cursor: pointer;
 }
-.links .btn:hover, .cv-download .btn:hover {
+.links .btn:hover {
   color: var(--global-theme-color);
   border-color: var(--global-theme-color);
   text-decoration: none;
@@ -314,24 +315,6 @@ ol.bibliography > li { margin-bottom: 1rem; }
 
 @media (max-width: 575.98px) { .contact-icons { font-size: 2.2rem; } }
 
-/* ---------- CV ---------- */
-.cv-download { margin-bottom: 1.5rem; }
-.cv-download .btn { font-size: 0.9rem; padding: 0.3rem 0.8rem; }
-.placeholder-note {
-  padding: 0.8rem 1rem;
-  border-left: 3px solid var(--global-theme-color);
-  background-color: var(--global-code-bg-color);
-  margin-bottom: 2rem;
-}
-article h2 { font-size: 1.6rem; margin-top: 2rem; }
-.cv-entry { display: flex; gap: 1rem; margin-bottom: 0.8rem; }
-.cv-date {
-  flex: 0 0 6rem;
-  color: var(--global-text-color-light);
-  font-size: 0.9rem; padding-top: 0.1rem;
-}
-.cv-sub { color: var(--global-text-color-light); font-size: 0.9rem; }
-
 /* ---------- Footer ---------- */
 footer {
   position: fixed; bottom: 0; left: 0; right: 0;
@@ -350,3 +333,4 @@ footer a:hover { color: var(--global-theme-color); }
   body { padding-bottom: 0; }
   .content { margin-bottom: 2rem; }
 }
+

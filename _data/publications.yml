@@ -30,6 +30,31 @@
     performance compared to closed-book baselines due to the retrieval of noisy, non-authoritative
     precedents. We release CaseFacts to spur research into legal fact verification systems.
 
+- key: putta2026claimcheckrt
+  year: 2026
+  abbr: CySoc
+  title: "ClaimCheck: Real-Time Automatic Fact-Checking with Small Language Models"
+  url: https://workshop-proceedings.icwsm.org/abstract.php?id=2026_05
+  authors: [Akshith Reddy Putta, Jacob Devasier, Chengkai Li]
+  venue: "7th International Workshop on Cyber Social Threats (CySoc) at ICWSM 2026"
+  selected: true
+  links:
+    paper: https://workshop-proceedings.icwsm.org/abstract.php?id=2026_05
+    arxiv: https://arxiv.org/abs/2510.01226
+    demo: https://idir.claimbuster.org/claimcheck/
+    code: https://github.com/idirlab/claimcheck
+  abstract: >-
+    We introduce ClaimCheck, an LLM-guided automatic fact-checking system designed to verify real-world
+    claims using live Web evidence and small language models. Unlike prior systems that rely on large,
+    closed-source models and static knowledge stores, ClaimCheck employs a transparent, stepwise
+    verification pipeline that mirrors human fact-checking workflows consisting of Web search query
+    planning, Web-based evidence retrieval and summarization, evidence synthesis and re-retrieval, and claim
+    verdict evaluation. Each module is optimized for small LLMs, allowing the system to deliver accurate and
+    interpretable fact-checking with significantly lower computational requirements. Despite using a much
+    smaller Qwen3-4B model, ClaimCheck achieves state-of-the-art accuracy of 76.4% on the AVeriTeC dataset,
+    outperforming previous approaches using LLaMA3.1 70B and GPT-4o. Extensive ablations demonstrate that
+    careful modular design and prompting strategies can overcome the limitations of smaller LLMs.
+
 - key: devasier2026frameguided
   year: 2026
   abbr: LREC
@@ -55,30 +80,6 @@
     identifies evidence retrieval as the primary bottleneck, with models struggling to find the correct data
     in massive tables. This dataset provides a critical new resource for advancing research on this
     unsolved, real-world problem.
-
-- key: putta2025claimcheckrt
-  year: 2025
-  abbr: arXiv
-  title: "ClaimCheck: Real-Time Fact-Checking with Small Language Models"
-  url: https://arxiv.org/abs/2510.01226
-  authors: [Akshith Reddy Putta, Jacob Devasier, Chengkai Li]
-  venue: "arXiv preprint arXiv:2510.01226"
-  selected: true
-  links:
-    arxiv: https://arxiv.org/abs/2510.01226
-    demo: https://idir.claimbuster.org/claimcheck/
-    code: https://github.com/idirlab/claimcheck
-  abstract: >-
-    We introduce ClaimCheck, an LLM-guided automatic fact-checking system designed to verify real-world
-    claims using live Web evidence and small language models. Unlike prior systems that rely on large,
-    closed-source models and static knowledge stores, ClaimCheck employs a transparent, stepwise
-    verification pipeline that mirrors human fact-checking workflows consisting of Web search query
-    planning, Web-based evidence retrieval and summarization, evidence synthesis and re-retrieval, and claim
-    verdict evaluation. Each module is optimized for small LLMs, allowing the system to deliver accurate and
-    interpretable fact-checking with significantly lower computational requirements. Despite using a much
-    smaller Qwen3-4B model, ClaimCheck achieves state-of-the-art accuracy of 76.4% on the AVeriTeC dataset,
-    outperforming previous approaches using LLaMA3.1 70B and GPT-4o. Extensive ablations demonstrate that
-    careful modular design and prompting strategies can overcome the limitations of smaller LLMs.
 
 - key: devasier2025frames
   year: 2025

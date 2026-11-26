@@ -11,7 +11,7 @@ plain Jekyll so GitHub Pages can build it directly (no Actions workflow needed).
 | Bio / research areas  | `index.md`                                                    |
 | News                  | `_data/news.yml`                                              |
 | Publications          | `_data/publications.yml` (`selected: true` → home page)       |
-| CV                    | `cv.md` and `assets/pdf/cv.pdf`                               |
+| CV                    | `cv-source/cv.tex` → compile → `assets/pdf/cv.pdf`            |
 | Name, email, socials  | `_config.yml`                                                 |
 | Headshot              | `assets/img/headshot.jpg` (4:5 portrait)                      |
 | Colors / layout       | `assets/css/main.css`                                         |

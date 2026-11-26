@@ -1,8 +1,12 @@
 # News items, newest first. `text` is Markdown.
+- date: 2026-07-15
+  text: "Started as an undergraduate research assistant with [Elias Stengel-Eskin](https://esteng.github.io/) at UT Austin!"
 - date: 2026-07-01
   text: "[CaseFacts](https://aclanthology.org/2026.acl-long.785/), a benchmark for legal fact-checking against U.S. Supreme Court precedent, appears at **ACL 2026**!"
 - date: 2026-05-01
   text: "[Frame-Guided Synthetic Claim Generation](https://aclanthology.org/2026.lrec-1.136/), a large-scale multilingual benchmark for fact-checking over high-volume tabular data, appears at **LREC 2026**."
+- date: 2026-05-26
+  text: "Presented [ClaimCheck: Real-Time Automatic Fact-Checking with Small Language Models](https://workshop-proceedings.icwsm.org/abstract.php?id=2026_05) at the **CySoc workshop at ICWSM 2026**."
 - date: 2025-10-01
   text: "New preprint! [ClaimCheck: Real-Time Fact-Checking with Small Language Models](https://arxiv.org/abs/2510.01226) reaches state-of-the-art accuracy on AVeriTeC with a 4B model. Try the [live demo](https://idir.claimbuster.org/claimcheck/)."
 - date: 2025-07-01
