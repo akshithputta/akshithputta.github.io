@@ -4,9 +4,10 @@
 title: Akshith Reddy Putta
 first_name: Akshith Reddy
 last_name: Putta
+tagline: NLP Researcher at UT Austin
 description: >-
-  Akshith Reddy Putta — NLP researcher working on automated fact-checking,
-  retrieval, and small language models.
+  Undergraduate NLP researcher at The University of Texas at Austin working on
+  automated fact-checking, retrieval, and small language models.
 keywords: NLP, natural language processing, fact-checking, computational linguistics, AI
 url: https://akshithputta.github.io
 baseurl: ""
@@ -33,6 +34,15 @@ nav:
     url: /publications/
   - title: cv
     url: /assets/pdf/cv.pdf
+
+# Social-preview (Open Graph / Twitter) defaults
+twitter:
+  card: summary
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/img/headshot.jpg
 
 # Number of news items shown on the home page
 news_limit: 5

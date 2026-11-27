@@ -18,7 +18,9 @@
 \usepackage[hidelinks]{hyperref}
 
 \definecolor{linkblue}{RGB}{0, 72, 160}
-\hypersetup{colorlinks=true, urlcolor=linkblue, linkcolor=black}
+\hypersetup{colorlinks=true, urlcolor=linkblue, linkcolor=black,
+  pdftitle={Akshith Reddy Putta -- Curriculum Vitae}, pdfauthor={Akshith Reddy Putta},
+  pdfsubject={Curriculum Vitae}, pdfkeywords={NLP, fact-checking, CV}}
 \urlstyle{same}
 
 \setlength{\parindent}{0pt}
@@ -44,6 +46,13 @@
     \textbf{#1}\hfill #2\\
     {\small #3\hfill #4}
   \end{minipage}\par\vspace{0.15em}%
+}
+% \cvproject{Name}{links}{Dates}
+\newcommand{\cvproject}[3]{%
+  \par\noindent\hspace*{1.2em}%
+  \begin{minipage}[t]{\dimexpr\linewidth-1.2em\relax}
+    \textbf{#1}\ \ {\small #2}\hfill {\small #3}
+  \end{minipage}\par\vspace{0.1em}%
 }
 \newcommand{\advisor}[1]{ -- \textit{Advisor: #1}}
 
@@ -102,7 +111,7 @@
 \vspace{0.45em}
 
 \cventry{The University of Texas at Arlington -- IDIR Lab}{Arlington, USA}
-        {Undergraduate Research Assistant\advisor{Chengkai Li}}{May 2024--July 2026}
+        {Research Assistant\advisor{Chengkai Li}}{May 2024--July 2026}
 \begin{cvdetails}
   \item NLP research on automated fact-checking, retrieval over structured data, and frame semantics
   \item Led two first-author research projects (ClaimCheck, CaseFacts) to publication at ACL venues
@@ -112,8 +121,7 @@
 % ---- Research Projects -------------------------------------------------------
 \section{Research Projects}
 
-\cventry{CaseFacts: Legal Fact-Checking and Precedent Retrieval}{\paper{https://aclanthology.org/2026.acl-long.785/} \code{https://github.com/idirlab/CaseFacts}}
-        {First author -- ACL 2026}{2025--2026}
+\cvproject{CaseFacts}{\paper{https://aclanthology.org/2026.acl-long.785/} \code{https://github.com/idirlab/CaseFacts}}{2025--2026}
 \begin{cvdetails}
   \item Built the first large-scale benchmark (6,294 claims) for verifying colloquial legal claims against
         U.S.\ Supreme Court precedent, labeled Supported, Refuted, or Overruled
@@ -122,8 +130,7 @@
   \item Showed that unrestricted web search \emph{degrades} LLM fact-checking relative to closed-book baselines
 \end{cvdetails}
 
-\cventry{ClaimCheck: Real-Time Fact-Checking with Small Language Models}{\demo{https://idir.claimbuster.org/claimcheck/} \code{https://github.com/idirlab/claimcheck}}
-        {First author -- KnowledgeNLP @ NAACL 2025, CySoc @ ICWSM 2026}{October 2024--July 2025}
+\cvproject{ClaimCheck}{\demo{https://idir.claimbuster.org/claimcheck/} \code{https://github.com/idirlab/claimcheck}}{October 2024--July 2025}
 \begin{cvdetails}
   \item Built an explainable, agentic fact-checking system that verifies real-world claims with live web
         evidence and a small (4B) reasoning LLM
@@ -131,11 +138,9 @@
   \item 76.4\% verdict accuracy on AVeriTeC, +5.9 points over the previous best system, which used far larger models
 \end{cvdetails}
 
-\cventry{ClaimLens: Frame-Semantic and Check-Worthiness Methods for Fact-Checking}{}
-        {Contributing author -- Findings of ACL 2025, LREC 2026}{May 2024--November 2025}
+\cvproject{ClaimLens}{}{May 2024--November 2025}
 \begin{cvdetails}
   \item Detects check-worthy factual statements to counter misinformation on social media
-  \item Used semantic frames to structure claims and guide evidence retrieval over large statistical (OECD) tables
 \end{cvdetails}
 
 % ---- Publications ------------------------------------------------------------
